@@ -1,0 +1,18 @@
+@relation aprendizaje_supervisado_estudiantes
+
+@attribute horas_estudio numeric
+@attribute asistencia numeric
+@attribute promedio_tareas numeric
+@attribute aprobado {si,no}
+
+@data
+2,60,10,no
+3,65,11,no
+4,70,12,no
+5,75,13,si
+6,80,14,si
+7,85,15,si
+8,90,16,si
+1,50,08,no
+9,95,18,si
+3,55,09,no
